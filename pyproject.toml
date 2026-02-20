@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "maiaa"
+version = "0.1.0"
+description = "AI-powered hyper-personalized cold email sequence generator"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.49.0",
+    "typer>=0.12.0",
+    "pydantic>=2.0.0",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.0",
+    "rich>=13.0.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.0",
+]
+
+[project.scripts]
+maiaa = "maiaa.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/maiaa"]
+
+[tool.hatch.envs.default]
+python = "3.11"

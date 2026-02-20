@@ -1,0 +1,26 @@
+product_name: "maiaa"
+one_liner: "We help B2B sales teams book 3x more meetings by generating hyper-personalised
+  outbound sequences powered by AI research"
+target_icp: "B2B SaaS companies with 20-500 employees, outbound sales teams of 3+
+  reps, Series A to Series C"
+key_benefits:
+  - "Researches every prospect automatically — LinkedIn, company news, industry signals"
+  - "Generates unique, template-free email sequences per prospect in minutes"
+  - "No prompt engineering needed — describe your product in plain English"
+  - "Integrates with any CRM or outreach tool via CSV export"
+pain_points_we_solve:
+  - "Sales reps spend 2-3 hours per prospect on manual research before writing one email"
+  - "Generic templates get ignored — reply rates under 2%"
+  - "Personalisation at scale feels impossible without hiring a huge team"
+  - "AI email tools write generic, obviously-AI content that prospects immediately recognise"
+email_sequence_length: 4
+model: "claude-sonnet-4-6"
+sender:
+  name: "Alex Rivera"
+  title: "Head of Partnerships"
+  company: "maiaa"
+  tone: "conversational"
+  signature: |
+    Alex Rivera
+    Head of Partnerships @ maiaa
+    alex@maiaa.ai | maiaa.ai
